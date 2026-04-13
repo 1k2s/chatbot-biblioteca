@@ -1,0 +1,97 @@
+version: "3.1"
+
+stories:
+
+- story: saudacao e despedida
+  steps:
+  - intent: saudacao
+  - action: utter_saudacao
+  - intent: despedida
+  - action: utter_despedida
+
+- story: buscar livro por titulo com entidade
+  steps:
+  - intent: saudacao
+  - action: utter_saudacao
+  - intent: buscar_livro_por_titulo
+    entities:
+    - titulo: "Dom Casmurro"
+  - action: action_buscar_por_titulo
+  - intent: despedida
+  - action: utter_despedida
+
+- story: buscar livro por titulo sem entidade
+  steps:
+  - intent: saudacao
+  - action: utter_saudacao
+  - intent: buscar_livro_por_titulo
+  - action: utter_perguntar_titulo
+  - intent: buscar_livro_por_titulo
+    entities:
+    - titulo: "Dom Casmurro"
+  - action: action_buscar_por_titulo
+  - intent: despedida
+  - action: utter_despedida
+
+- story: buscar livro por autor com entidade
+  steps:
+  - intent: saudacao
+  - action: utter_saudacao
+  - intent: buscar_livro_por_autor
+    entities:
+    - autor: "Machado de Assis"
+  - action: action_buscar_por_autor
+  - intent: despedida
+  - action: utter_despedida
+
+- story: buscar livro por autor sem entidade
+  steps:
+  - intent: saudacao
+  - action: utter_saudacao
+  - intent: buscar_livro_por_autor
+  - action: utter_perguntar_autor
+  - intent: buscar_livro_por_autor
+    entities:
+    - autor: "Machado de Assis"
+  - action: action_buscar_por_autor
+  - intent: despedida
+  - action: utter_despedida
+
+- story: buscar livro por assunto com entidade
+  steps:
+  - intent: saudacao
+  - action: utter_saudacao
+  - intent: buscar_livro_por_assunto
+    entities:
+    - assunto: "filosofia"
+  - action: action_buscar_por_assunto
+  - intent: despedida
+  - action: utter_despedida
+
+- story: buscar livro por assunto sem entidade
+  steps:
+  - intent: saudacao
+  - action: utter_saudacao
+  - intent: buscar_livro_por_assunto
+  - action: utter_perguntar_assunto
+  - intent: buscar_livro_por_assunto
+    entities:
+    - assunto: "filosofia"
+  - action: action_buscar_por_assunto
+  - intent: despedida
+  - action: utter_despedida
+
+- story: busca multipla - titulo e depois autor
+  steps:
+  - intent: saudacao
+  - action: utter_saudacao
+  - intent: buscar_livro_por_titulo
+    entities:
+    - titulo: "Iracema"
+  - action: action_buscar_por_titulo
+  - intent: buscar_livro_por_autor
+    entities:
+    - autor: "José de Alencar"
+  - action: action_buscar_por_autor
+  - intent: despedida
+  - action: utter_despedida

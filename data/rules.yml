@@ -1,0 +1,18 @@
+version: "3.1"
+
+rules:
+
+- rule: Saudar o usuário quando ele cumprimentar
+  steps:
+  - intent: saudacao
+  - action: utter_saudacao
+
+- rule: Despedir do usuário quando ele se despedir
+  steps:
+  - intent: despedida
+  - action: utter_despedida
+
+- rule: Informar que é um bot quando o usuário perguntar
+  steps:
+  - intent: desafio_bot
+  - action: utter_iamabot

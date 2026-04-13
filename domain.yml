@@ -1,0 +1,90 @@
+version: "3.1"
+
+intents:
+  - saudacao
+  - despedida
+  - confirmacao
+  - negacao
+  - humor_otimo
+  - humor_triste
+  - buscar_livro_por_titulo
+  - buscar_livro_por_autor
+  - buscar_livro_por_assunto
+  - desafio_bot
+
+entities:
+  - titulo
+  - autor
+  - assunto
+
+slots:
+  titulo:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: titulo
+  autor:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: autor
+  assunto:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: assunto
+
+responses:
+  utter_saudacao:
+  - text: "Olá! Bem-vindo à biblioteca. Como posso ajudar você hoje?"
+  - text: "Oi! Seja bem-vindo. Posso ajudá-lo a encontrar um livro?"
+
+  utter_despedida:
+  - text: "Até logo! Volte sempre à biblioteca."
+  - text: "Tchau! Espero ter ajudado. Boa leitura!"
+
+  utter_buscar_livro_por_titulo:
+  - text: "Vou buscar o livro \"{titulo}\" no nosso acervo. Um momento..."
+  - text: "Procurando pelo título \"{titulo}\"... Aguarde um instante."
+
+  utter_perguntar_titulo:
+  - text: "Qual é o título do livro que você está procurando?"
+
+  utter_buscar_livro_por_autor:
+  - text: "Vou buscar os livros do autor {autor} no nosso acervo. Um momento..."
+  - text: "Procurando obras de {autor}... Aguarde um instante."
+
+  utter_perguntar_autor:
+  - text: "Qual é o nome do autor que você deseja buscar?"
+
+  utter_buscar_livro_por_assunto:
+  - text: "Vou buscar livros sobre \"{assunto}\" no nosso acervo. Um momento..."
+  - text: "Procurando livros sobre o assunto \"{assunto}\"... Aguarde um instante."
+
+  utter_perguntar_assunto:
+  - text: "Qual assunto ou tema você está procurando?"
+
+  utter_cheer_up:
+  - text: "Aqui está algo para animar você:"
+    image: "https://i.imgur.com/nGF1K8f.jpg"
+
+  utter_did_that_help:
+  - text: "Isso te ajudou?"
+
+  utter_happy:
+  - text: "Ótimo! Boa leitura!"
+
+  utter_iamabot:
+  - text: "Sou um bot da biblioteca, desenvolvido com Rasa."
+
+  utter_erro_busca:
+  - text: "Não encontrei nenhum livro com essa informação. Tente buscar com outros termos."
+
+actions:
+  - action_buscar_por_titulo
+  - action_buscar_por_autor
+  - action_buscar_por_assunto
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

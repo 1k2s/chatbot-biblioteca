@@ -1,0 +1,133 @@
+version: "3.1"
+
+nlu:
+- intent: saudacao
+  examples: |
+    - oi
+    - olá
+    - ola
+    - e aí
+    - bom dia
+    - boa tarde
+    - boa noite
+    - tudo bem?
+    - tudo bom?
+    - oi tudo bem
+    - olá tudo bem
+    - hey
+    - oi oi
+
+- intent: despedida
+  examples: |
+    - tchau
+    - até logo
+    - ate logo
+    - até mais
+    - ate mais
+    - até mais ver
+    - boa noite
+    - tenha um bom dia
+    - até a próxima
+    - falou
+    - flw
+    - tchau tchau
+    - até logo mais
+
+- intent: confirmacao
+  examples: |
+    - sim
+    - s
+    - claro
+    - com certeza
+    - isso mesmo
+    - correto
+    - exato
+    - pode ser
+    - concordo
+
+- intent: negacao
+  examples: |
+    - não
+    - nao
+    - n
+    - nunca
+    - de jeito nenhum
+    - não quero
+    - não gostei
+    - negativo
+    - de forma alguma
+
+- intent: humor_otimo
+  examples: |
+    - estou ótimo
+    - muito bem
+    - estou ótimo obrigado
+    - me sinto incrível
+    - estou feliz
+    - tudo ótimo
+    - maravilhoso
+    - estou excelente
+    - não poderia estar melhor
+    - estou muito bem
+
+- intent: humor_triste
+  examples: |
+    - estou triste
+    - não estou bem
+    - me sinto mal
+    - estou chateado
+    - muito triste
+    - estou péssimo
+    - não está bom
+    - estou desanimado
+    - me sinto horrível
+    - tá difícil
+
+- intent: buscar_livro_por_titulo
+  examples: |
+    - quero buscar um livro pelo título
+    - buscar livro por título
+    - procurar livro pelo nome
+    - encontrar livro pelo título
+    - tem o livro [Dom Casmurro](titulo)?
+    - quero encontrar o livro [O Cortiço](titulo)
+    - você tem o livro [A Moreninha](titulo)?
+    - busca o livro chamado [Iracema](titulo)
+    - procura o título [Memórias Póstumas de Brás Cubas](titulo)
+    - existe o livro [Vidas Secas](titulo) aqui?
+
+- intent: buscar_livro_por_autor
+  examples: |
+    - quero buscar livros por autor
+    - buscar livro pelo autor
+    - procurar livros de um autor
+    - encontrar livros de um escritor
+    - tem livros de [Machado de Assis](autor)?
+    - quero livros de [José de Alencar](autor)
+    - busca livros do autor [Graciliano Ramos](autor)
+    - quais livros de [Clarice Lispector](autor) vocês têm?
+    - procura obras de [Jorge Amado](autor)
+    - você tem algum livro de [Guimarães Rosa](autor)?
+
+- intent: buscar_livro_por_assunto
+  examples: |
+    - quero buscar livros por assunto
+    - buscar livro pelo assunto
+    - procurar livros sobre um tema
+    - encontrar livros sobre um assunto
+    - tem livros sobre [programação](assunto)?
+    - quero livros sobre [história do Brasil](assunto)
+    - busca livros do assunto [filosofia](assunto)
+    - quais livros de [ficção científica](assunto) vocês têm?
+    - procura livros sobre [meio ambiente](assunto)
+    - você tem algum livro de [romance](assunto)?
+
+- intent: desafio_bot
+  examples: |
+    - você é um robô?
+    - você é humano?
+    - estou falando com um bot?
+    - você é uma máquina?
+    - isso é um robô?
+    - você é uma inteligência artificial?
+    - é um atendente virtual?

@@ -1,0 +1,21 @@
+# Ambiente virtual Python
+venv/
+
+# Modelo treinado pelo Rasa
+models/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Resultados de testes e logs
+results/
+logs/
+*.log
+
+# Arquivos temporários do Rasa
+.rasa/
+
+# Credenciais sensíveis
+credentials.yml
